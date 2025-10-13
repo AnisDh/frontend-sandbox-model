@@ -1,3 +1,5 @@
+> The code from this repository has been integrated to the [frontend-platform monorepo](https://github.com/cyberrangecz/frontend-platform), where development and maintenance continue.
+
 # CyberRangeᶜᶻ Platform Sandbox Model
 
 This library contains frontend model of [Sandbox service](https://github.com/cyberrangecz/backend-sandbox-service).
